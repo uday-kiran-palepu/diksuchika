@@ -1,0 +1,17 @@
+{
+  "name": "Diksuchika",
+  "install": "npm ci",
+  "ports": [
+    {
+      "name": "web",
+      "port": 5173
+    }
+  ],
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "npm run dev",
+      "description": "Vite development server for the Diksuchika web app"
+    }
+  ]
+}
